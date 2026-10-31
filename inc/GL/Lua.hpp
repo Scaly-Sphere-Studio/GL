@@ -95,7 +95,7 @@ inline void lua_setup_GL(sol::state& lua)
         sol::resolve<void(glm::vec3)>(&Camera::move),
         sol::resolve<void(glm::vec3, bool)>(&Camera::move)
     );
-    camera["rotation"] = sol::property(&Camera::getPosition, &Camera::setPosition);
+    camera["rotation"] = sol::property(&Camera::getRotation, &Camera::setRotation);
     camera["rotate"] = &Camera::rotate;
     camera["proj_type"] = sol::property(&Camera::getProjectionType, &Camera::setProjectionType);
     camera["fov"] = sol::property(&Camera::getFOV, &Camera::setFOV);
