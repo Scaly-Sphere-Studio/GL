@@ -1,0 +1,350 @@
+{
+  "DownloadVcpkgScripts.ps1": {
+    "mtime": 1747849210.0863323,
+    "seen": 1796502788.1978216,
+    "ast_hash": "9aeee98ff1c311f70d622149389db909",
+    "semantic_hash": "9aeee98ff1c311f70d622149389db909"
+  },
+  "GL.sln": {
+    "mtime": 1747849210.0873322,
+    "seen": 1796502788.1978264,
+    "ast_hash": "9fb09b8ca861b32f93e8e2c21c28da3d",
+    "semantic_hash": "9fb09b8ca861b32f93e8e2c21c28da3d"
+  },
+  "Init.lua": {
+    "mtime": 1768772763.974208,
+    "seen": 1796502788.1978283,
+    "ast_hash": "39c993ac2dfeee041d7b10fd9504bb89",
+    "semantic_hash": "39c993ac2dfeee041d7b10fd9504bb89"
+  },
+  "Loop.lua": {
+    "mtime": 1747849210.0873322,
+    "seen": 1796502788.1978295,
+    "ast_hash": "533f9f7672ebced5ea89d493e2721bf9",
+    "semantic_hash": "533f9f7672ebced5ea89d493e2721bf9"
+  },
+  "inc/GL.hpp": {
+    "mtime": 1784212049.1982877,
+    "seen": 1796502788.1978304,
+    "ast_hash": "6d26ad2a39e405d08dd6f388d3ae90df",
+    "semantic_hash": "6d26ad2a39e405d08dd6f388d3ae90df"
+  },
+  "inc/GL/Animations/Animation.hpp": {
+    "mtime": 1784212021.909798,
+    "seen": 1796502788.1978314,
+    "ast_hash": "d7ba71988d645f50af311ea28b07f268",
+    "semantic_hash": "d7ba71988d645f50af311ea28b07f268"
+  },
+  "inc/GL/Animations/Shake_Generator.hpp": {
+    "mtime": 1785088154.1499016,
+    "seen": 1796502788.197832,
+    "ast_hash": "c061f5a0008bbf417c7c00754cf7c422",
+    "semantic_hash": "c061f5a0008bbf417c7c00754cf7c422"
+  },
+  "inc/GL/Lua.hpp": {
+    "mtime": 1783530328.8764076,
+    "seen": 1796502788.197833,
+    "ast_hash": "749fa66bb0342cda6b53c7a37731a383",
+    "semantic_hash": "749fa66bb0342cda6b53c7a37731a383"
+  },
+  "inc/GL/Objects/Basic.hpp": {
+    "mtime": 1768772763.974208,
+    "seen": 1796502788.1978338,
+    "ast_hash": "71c3f94b3baf28be1e29556b2612a7cb",
+    "semantic_hash": "71c3f94b3baf28be1e29556b2612a7cb"
+  },
+  "inc/GL/Objects/Camera.hpp": {
+    "mtime": 1768772763.974208,
+    "seen": 1796502788.1978345,
+    "ast_hash": "2c3663b34661449340b706dd3a2d08f7",
+    "semantic_hash": "2c3663b34661449340b706dd3a2d08f7"
+  },
+  "inc/GL/Objects/Materials.hpp": {
+    "mtime": 1778009252.2999775,
+    "seen": 1796502788.1978352,
+    "ast_hash": "51390dbd95e127e66593bdfea5400762",
+    "semantic_hash": "51390dbd95e127e66593bdfea5400762"
+  },
+  "inc/GL/Objects/Model.hpp": {
+    "mtime": 1777639000.773996,
+    "seen": 1796502788.1978364,
+    "ast_hash": "047d812ea549fd3b1ed432f09661c174",
+    "semantic_hash": "047d812ea549fd3b1ed432f09661c174"
+  },
+  "inc/GL/Objects/Models/Line.hpp": {
+    "mtime": 1768772763.974208,
+    "seen": 1796502788.197837,
+    "ast_hash": "32b2f22dbf2d3cd51eabba2072d09fc8",
+    "semantic_hash": "32b2f22dbf2d3cd51eabba2072d09fc8"
+  },
+  "inc/GL/Objects/Models/LineRenderer.hpp": {
+    "mtime": 1768772763.974208,
+    "seen": 1796502788.1978378,
+    "ast_hash": "d3ac97f554381e68a8ced6519b1e63cc",
+    "semantic_hash": "d3ac97f554381e68a8ced6519b1e63cc"
+  },
+  "inc/GL/Objects/Models/Plane.hpp": {
+    "mtime": 1783020532.6822088,
+    "seen": 1796502788.1978385,
+    "ast_hash": "b5124bf5cb08b6595012a4b996515ada",
+    "semantic_hash": "b5124bf5cb08b6595012a4b996515ada"
+  },
+  "inc/GL/Objects/Models/PlaneRenderer.hpp": {
+    "mtime": 1783455050.0050144,
+    "seen": 1796502788.1978393,
+    "ast_hash": "dadf882463086cff85126dcaf1311dab",
+    "semantic_hash": "dadf882463086cff85126dcaf1311dab"
+  },
+  "inc/GL/Objects/Models/Shapes.hpp": {
+    "mtime": 1783025747.4195855,
+    "seen": 1796502788.19784,
+    "ast_hash": "4d42e1a35faef8d0f2fd321ba295ab2c",
+    "semantic_hash": "4d42e1a35faef8d0f2fd321ba295ab2c"
+  },
+  "inc/GL/Objects/Models/UIRenderer.hpp": {
+    "mtime": 1783022221.0873747,
+    "seen": 1796502788.1978407,
+    "ast_hash": "09fd5cba9c8c173e1e5668aeea6377bf",
+    "semantic_hash": "09fd5cba9c8c173e1e5668aeea6377bf"
+  },
+  "inc/GL/Objects/Noise.hpp": {
+    "mtime": 1784062788.5979168,
+    "seen": 1796502788.1978414,
+    "ast_hash": "95e406d18905fb9a68b39fd29571e0f1",
+    "semantic_hash": "95e406d18905fb9a68b39fd29571e0f1"
+  },
+  "inc/GL/Objects/Renderer.hpp": {
+    "mtime": 1777639000.773996,
+    "seen": 1796502788.1978424,
+    "ast_hash": "5705bcda9489973d983f6a0461da5d0b",
+    "semantic_hash": "5705bcda9489973d983f6a0461da5d0b"
+  },
+  "inc/GL/Objects/Shaders.hpp": {
+    "mtime": 1783775750.8530717,
+    "seen": 1796502788.1978433,
+    "ast_hash": "0c5d022a7f75814d247ec606ac450eb0",
+    "semantic_hash": "0c5d022a7f75814d247ec606ac450eb0"
+  },
+  "inc/GL/Objects/Texture.hpp": {
+    "mtime": 1794568275.788087,
+    "seen": 1796502788.197844,
+    "ast_hash": "143074f06002c68fdfaac55e55c64c46",
+    "semantic_hash": "143074f06002c68fdfaac55e55c64c46"
+  },
+  "inc/GL/Window.hpp": {
+    "mtime": 1783757672.4435723,
+    "seen": 1796502788.197845,
+    "ast_hash": "c8d801eb45e6bcd5af98b140e7c39581",
+    "semantic_hash": "c8d801eb45e6bcd5af98b140e7c39581"
+  },
+  "inc/SceneGraph/Node_Input.h": {
+    "mtime": 1782595000.2054782,
+    "seen": 1796502788.1978457,
+    "ast_hash": "4f7dfa4447851b6c5fa3ab99c8131386",
+    "semantic_hash": "4f7dfa4447851b6c5fa3ab99c8131386"
+  },
+  "inc/SceneGraph/Node_Primitive.h": {
+    "mtime": 1784034700.7779288,
+    "seen": 1796502788.1978464,
+    "ast_hash": "4f9adb77ffb251122f0278e4d53e9bc8",
+    "semantic_hash": "4f9adb77ffb251122f0278e4d53e9bc8"
+  },
+  "inc/SceneGraph/Node_UI.h": {
+    "mtime": 1784034707.9707277,
+    "seen": 1796502788.1978474,
+    "ast_hash": "cb6b0349258b6f17c23d516200983599",
+    "semantic_hash": "cb6b0349258b6f17c23d516200983599"
+  },
+  "inc/SceneGraph/scenegraph.h": {
+    "mtime": 1784028639.9224951,
+    "seen": 1796502788.1978483,
+    "ast_hash": "89aad0692b2fa6854c8d52c0c7f02d8f",
+    "semantic_hash": "89aad0692b2fa6854c8d52c0c7f02d8f"
+  },
+  "inc/Settings/Theme.h": {
+    "mtime": 1769984688.3002567,
+    "seen": 1796502788.197849,
+    "ast_hash": "95103bc7b15217ef821a92da6ea497ad",
+    "semantic_hash": "95103bc7b15217ef821a92da6ea497ad"
+  },
+  "src/Animations/Animation.cpp": {
+    "mtime": 1784212047.9504397,
+    "seen": 1796502788.1978498,
+    "ast_hash": "70187dcc1009e2da255543ccd0c61a58",
+    "semantic_hash": "70187dcc1009e2da255543ccd0c61a58"
+  },
+  "src/DemoMain.cpp": {
+    "mtime": 1783530897.8127744,
+    "seen": 1796502788.1978507,
+    "ast_hash": "760e397b24c4c94b412201a76a933a53",
+    "semantic_hash": "760e397b24c4c94b412201a76a933a53"
+  },
+  "src/Objects/Basic.cpp": {
+    "mtime": 1783530879.7191532,
+    "seen": 1796502788.1978514,
+    "ast_hash": "998ad9c4f8ef06b502630d3e4ec753ee",
+    "semantic_hash": "998ad9c4f8ef06b502630d3e4ec753ee"
+  },
+  "src/Objects/Camera.cpp": {
+    "mtime": 1766711195.0410614,
+    "seen": 1796502788.1978521,
+    "ast_hash": "d5e7f1216687f1ba6725e1b0f976366e",
+    "semantic_hash": "d5e7f1216687f1ba6725e1b0f976366e"
+  },
+  "src/Objects/Materials.cpp": {
+    "mtime": 1778187594.0530276,
+    "seen": 1796502788.1978528,
+    "ast_hash": "deac5916c5068cff3b48a2e4fa8e439e",
+    "semantic_hash": "deac5916c5068cff3b48a2e4fa8e439e"
+  },
+  "src/Objects/Model.cpp": {
+    "mtime": 1777639000.7770157,
+    "seen": 1796502788.1978543,
+    "ast_hash": "a6571185ccffdcd706edee83666f9e33",
+    "semantic_hash": "a6571185ccffdcd706edee83666f9e33"
+  },
+  "src/Objects/Models/Line.cpp": {
+    "mtime": 1768772763.9799278,
+    "seen": 1796502788.197855,
+    "ast_hash": "83b41b5be25863c7ad150819b8072e8d",
+    "semantic_hash": "83b41b5be25863c7ad150819b8072e8d"
+  },
+  "src/Objects/Models/LineRenderer.cpp": {
+    "mtime": 1777639000.7770157,
+    "seen": 1796502788.1978557,
+    "ast_hash": "cac4cf5a9e58eb711f5c3f44559ab5d5",
+    "semantic_hash": "cac4cf5a9e58eb711f5c3f44559ab5d5"
+  },
+  "src/Objects/Models/Plane.cpp": {
+    "mtime": 1783776306.560922,
+    "seen": 1796502788.1978564,
+    "ast_hash": "11983e559db1c50eda9b1ad6c2d27d73",
+    "semantic_hash": "11983e559db1c50eda9b1ad6c2d27d73"
+  },
+  "src/Objects/Models/PlaneRenderer.cpp": {
+    "mtime": 1783530912.8740664,
+    "seen": 1796502788.1978574,
+    "ast_hash": "cf86f4bd749ac16f73c66528e95d8be9",
+    "semantic_hash": "cf86f4bd749ac16f73c66528e95d8be9"
+  },
+  "src/Objects/Models/UIRenderer.cpp": {
+    "mtime": 1783775880.6569743,
+    "seen": 1796502788.1978583,
+    "ast_hash": "0e83be4561a61f1edc0e2bed92ba25d4",
+    "semantic_hash": "0e83be4561a61f1edc0e2bed92ba25d4"
+  },
+  "src/Objects/Noise.cpp": {
+    "mtime": 1784062805.7775562,
+    "seen": 1796502788.1978588,
+    "ast_hash": "836d6f81cdc016f11cd8b28d8a78eb44",
+    "semantic_hash": "836d6f81cdc016f11cd8b28d8a78eb44"
+  },
+  "src/Objects/Shaders.cpp": {
+    "mtime": 1783455044.763483,
+    "seen": 1796502788.1978598,
+    "ast_hash": "42075344c104eedd75b406cbe0e31b26",
+    "semantic_hash": "42075344c104eedd75b406cbe0e31b26"
+  },
+  "src/Objects/Texture.cpp": {
+    "mtime": 1794568726.1801355,
+    "seen": 1796502788.1978607,
+    "ast_hash": "b32911a3cb58cde80c3ba6437600639a",
+    "semantic_hash": "b32911a3cb58cde80c3ba6437600639a"
+  },
+  "src/Objects/Texture_APNG.cpp": {
+    "mtime": 1747849210.0928361,
+    "seen": 1796502788.1978614,
+    "ast_hash": "99534e82d64b90c7a8f59f67b5158a65",
+    "semantic_hash": "99534e82d64b90c7a8f59f67b5158a65"
+  },
+  "src/SceneGraph/Node_Input.cpp": {
+    "mtime": 1782595053.4124682,
+    "seen": 1796502788.1978624,
+    "ast_hash": "7fdca1084f1e119010fa2023a8c84ef2",
+    "semantic_hash": "7fdca1084f1e119010fa2023a8c84ef2"
+  },
+  "src/SceneGraph/Node_Primitive.cpp": {
+    "mtime": 1784029162.1143014,
+    "seen": 1796502788.1978633,
+    "ast_hash": "367abd1bdaf1c7552f3113aaff1b1958",
+    "semantic_hash": "367abd1bdaf1c7552f3113aaff1b1958"
+  },
+  "src/SceneGraph/Node_UI.cpp": {
+    "mtime": 1784035532.5068598,
+    "seen": 1796502788.1978638,
+    "ast_hash": "3b4e31dbd683e5c622332c228bed196f",
+    "semantic_hash": "3b4e31dbd683e5c622332c228bed196f"
+  },
+  "src/SceneGraph/scenegraph.cpp": {
+    "mtime": 1783991340.3021138,
+    "seen": 1796502788.197865,
+    "ast_hash": "9031f80f072c31e52c3fecfa1627985d",
+    "semantic_hash": "9031f80f072c31e52c3fecfa1627985d"
+  },
+  "src/Window/Context.cpp": {
+    "mtime": 1747849210.0928361,
+    "seen": 1796502788.1978655,
+    "ast_hash": "42743ed022775f479395adde476b65cc",
+    "semantic_hash": "42743ed022775f479395adde476b65cc"
+  },
+  "src/Window/Window.cpp": {
+    "mtime": 1783757678.8751779,
+    "seen": 1796502788.1978664,
+    "ast_hash": "d6f0fbffd336112314f063d35564de5d",
+    "semantic_hash": "d6f0fbffd336112314f063d35564de5d"
+  },
+  "src/Window/callbacks.cpp": {
+    "mtime": 1768772763.982446,
+    "seen": 1796502788.1978672,
+    "ast_hash": "6aacaa2347031664cfe5b8a6ee5923a3",
+    "semantic_hash": "6aacaa2347031664cfe5b8a6ee5923a3"
+  },
+  "src/Window/draw_frame.cpp": {
+    "mtime": 1768772763.982446,
+    "seen": 1796502788.1978679,
+    "ast_hash": "95eb3feb2a59b43075d21fb710977191",
+    "semantic_hash": "95eb3feb2a59b43075d21fb710977191"
+  },
+  "src/Window/handle_objects.cpp": {
+    "mtime": 1747849210.0938387,
+    "seen": 1796502788.1978688,
+    "ast_hash": "9bbec01e951501e322a2916969415619",
+    "semantic_hash": "9bbec01e951501e322a2916969415619"
+  },
+  "src/Window/pollEverything.cpp": {
+    "mtime": 1768772763.982446,
+    "seen": 1796502788.1978695,
+    "ast_hash": "81a03faba632ae8e45d027c22053c2d2",
+    "semantic_hash": "81a03faba632ae8e45d027c22053c2d2"
+  },
+  "src/Window/preset_shaders.cpp": {
+    "mtime": 1783775869.2809813,
+    "seen": 1796502788.1978703,
+    "ast_hash": "1f28c73b6eb529ba705a48ce736f525c",
+    "semantic_hash": "1f28c73b6eb529ba705a48ce736f525c"
+  },
+  "vcpkg-overlay-ports/fastnoise2/vcpkg.json": {
+    "mtime": 1783516960.9347725,
+    "seen": 1796502788.1978712,
+    "ast_hash": "dcb1a9d3688a37a1bac06839d1ed39b7",
+    "semantic_hash": "dcb1a9d3688a37a1bac06839d1ed39b7"
+  },
+  "vcpkg_scripts/Install.ps1": {
+    "mtime": 1747849211.3041773,
+    "seen": 1796502788.197872,
+    "ast_hash": "b28ae7f0d95f7cc8240268e8d63ff12e",
+    "semantic_hash": "b28ae7f0d95f7cc8240268e8d63ff12e"
+  },
+  "vcpkg_scripts/Remove.ps1": {
+    "mtime": 1747849211.3041773,
+    "seen": 1796502788.1978726,
+    "ast_hash": "2027c44f6b5d200d7188ad089cd0e48e",
+    "semantic_hash": "2027c44f6b5d200d7188ad089cd0e48e"
+  },
+  "vcpkg_scripts/variables.ps1": {
+    "mtime": 1747849211.3041773,
+    "seen": 1796502788.1978734,
+    "ast_hash": "ffe99f5b7a01c880576cac2557b1cb07",
+    "semantic_hash": "ffe99f5b7a01c880576cac2557b1cb07"
+  }
+}
